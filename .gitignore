@@ -1,0 +1,27 @@
+# 발표 자료 / 문서
+*.pdf
+*.pptx
+*.ppt
+
+# 시드 파일 (개인 데이터)
+message.txt
+*.txt
+
+# 결과 출력
+pipeline/output/
+
+# 환경 변수 (API 키)
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
